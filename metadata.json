@@ -1,0 +1,5 @@
+{
+  "name": "Gemini 2.5 Starter Kit",
+  "description": "A robust starter application demonstrating the correct implementation of the Google GenAI SDK (gemini-2.5-flash) with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
